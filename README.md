@@ -1,7 +1,6 @@
 # MRPNN Unity DirectX Interop
 ---
-![A funny dog GIF](./ReadMeResources/DemogGif.gif)
-![A funny dog GIF](./ReadMeResources/poster.png)
+![Running gif](./ReadMeResources/DemogGif.gif)
 ---
 
 This project integrates the neural network developed by [Jinkai Hu, Chengzhong Yu and Hongli Liu, Ling-qi Yan, Yiqian Wu and Xiaogang Jin](https://github.com/What-a-stupid-username/MRPNN/blob/main/README.md) into the unity graphics pipeline. 
