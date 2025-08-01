@@ -1,0 +1,2 @@
+full call  (last 100 calls): 11.2679 ms
+render camera call (last 100 calls): 10.25 ms
